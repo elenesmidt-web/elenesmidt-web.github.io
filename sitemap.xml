@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://elenesmidt-web.github.io/</loc></url>
+<url><loc>https://elenesmidt-web.github.io/p/en-cargobike.html</loc></url>
+<url><loc>https://elenesmidt-web.github.io/guias/en-cargobike.html</loc></url>
+<url><loc>https://elenesmidt-web.github.io/p/en-zeroturn.html</loc></url>
+<url><loc>https://elenesmidt-web.github.io/guias/en-zeroturn.html</loc></url>
 <url><loc>https://elenesmidt-web.github.io/p/libro-habitos-5min.html</loc></url>
 <url><loc>https://elenesmidt-web.github.io/p/libro-romance-eno.html</loc></url>
 <url><loc>https://elenesmidt-web.github.io/p/en-atv.html</loc></url>
@@ -132,6 +136,7 @@
 <url><loc>https://elenesmidt-web.github.io/blog/intervalos-mantenimiento-camiones-km-horas.html</loc></url>
 <url><loc>https://elenesmidt-web.github.io/blog/excavator-maintenance-intervals-tracker.html</loc></url>
 <url><loc>https://elenesmidt-web.github.io/blog/atv-maintenance-intervals-checklist.html</loc></url>
+<url><loc>https://elenesmidt-web.github.io/blog/fleet-maintenance-logging-guide.html</loc></url>
 <url><loc>https://elenesmidt-web.github.io/s/calendario-redes.html</loc></url>
 <url><loc>https://elenesmidt-web.github.io/s/plan-anuncios.html</loc></url>
 <url><loc>https://elenesmidt-web.github.io/s/plan-mantenimiento.html</loc></url>
